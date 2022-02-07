@@ -1,0 +1,5 @@
+1. **Wanneer ik** een leuk sport maatje tegenkom, **wil ik** daar graag mee sporten **zodat ik** kan kijken of we bij elkaar passen.
+2. **Wanneer ik** een persoon tegenkom die sport bij dezelfde sportschool/sportclub, **wil ik** daar liever mee sporten **zodat ik** niet zit met eventueel overstappen van plaats.
+3. **Wanneer ik** als ervaren sporter graag een onervaren persoon wil helpen, **wil ik** kunnen sorteren op zoekfilters naar verschillende niveaus **zodat ik** een persoon van een ander niveau kan vinden.
+4. **Wanneer ik** niet zeker weet of iemand bij me past, **wil ik** met die persoon kunnen chatten **zodat ik** kan kijken of we dezelfde interesses hebben.
+5. **Wanneer ik** een profiel tegenkom waar ik absoluut geen match voel, **wil ik** die persoon disliken **zodat ik** andere profielen tegenkom.
