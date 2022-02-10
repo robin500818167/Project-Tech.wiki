@@ -11,4 +11,5 @@
 
 # Frontend development
 ## Week 1
-[Basics](https://github.com/robin500818167/Project-Tech/wiki/basics)
+*[Basics](https://github.com/robin500818167/Project-Tech/wiki/basics)
+*[Enhancement](https://github.com/robin500818167/Project-Tech/wiki/enhancement)
