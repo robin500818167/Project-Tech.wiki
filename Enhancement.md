@@ -6,7 +6,7 @@
 * chatfunctie -> server-side
 
 **Are you going to use web API's on the client to enhance the user experience?**
-Ik zou niet weten waar het voor nodig zou moeten zijn dus ik denk het niet
+Misschien om fake profielen op te halen maar dan zouden ze net de eigenschappen moeten hebben die ik nodig heb. Weet niet of dat bestaat.
 
 **What will happen if JavaScript is disabled? Will it degrade gracefully to HTML & CSS?**
 Ik denk dat het hele swipen dan niet mogelijk is en de app dus ook onbruikbaar is.
