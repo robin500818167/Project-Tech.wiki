@@ -22,7 +22,7 @@
 }`
 
 # Datatypes cardio on CodePen
-`/********************/
+/********************/
 /* DATATYPES PART 1 */
 /********************/
 
@@ -58,5 +58,5 @@ let isObject = {
 	frontEnd: "is fun",
 	backEnd: "less fun",
 	ProjectTech: "medium"
-};`
+};
 
