@@ -5,6 +5,8 @@
 * [Job Stories](https://github.com/robin500818167/Project-Tech/wiki/Job-Stories)
 * [Requirement list](https://github.com/robin500818167/Project-Tech/wiki/Requirement-list)
 * [Wireframes](https://github.com/robin500818167/Project-Tech/wiki/Wireframes)
+## Week 2
+* [Git it](https://github.com/robin500818167/Project-Tech/wiki/git-it)
 
 # Backend development
 ## Week 1
