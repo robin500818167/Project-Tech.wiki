@@ -1,0 +1,2 @@
+## Scss en Sass
+Ik ben met beide bekend als het gaat om het bestaan ervan. Ik heb er ooit ook wel iets mee gemaakt, maar verder niet meer gebruikt. Ik heb beetje research gedaan welke van de twee handiger/beter is en ik heb gekozen voor SCSS omdat die syntax me meer aanspreekt en nieuwer is. Hopelijk is nieuwer ook beter in dit geval. Ook omdat ik niet gewent, ben aan het oude zal ik niets missen 😉.
