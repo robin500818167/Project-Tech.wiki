@@ -11,6 +11,8 @@
 * [Local](https://github.com/robin500818167/Project-Tech/wiki/local)
 * [Linting](https://github.com/robin500818167/Project-Tech/wiki/linting)
 * [Build](https://github.com/robin500818167/Project-Tech/wiki/build)
+## Week 4
+* [Deploy](https://github.com/robin500818167/Project-Tech/wiki/deploy)
 
 # Backend development
 ## Week 1
