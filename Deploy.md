@@ -1,0 +1,2 @@
+## Vercel
+Ik heb gekozen voor Vercel. Deze keuze werd me aangeraden door oud-klasgenoten. Omdat hij op hetzelfde niveau zit als Heroku is het voor een beginner als het goed is wel te doen. Vercel heeft ook een dashboard online voor het overzicht. 
