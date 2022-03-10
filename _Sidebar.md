@@ -4,7 +4,7 @@
  <summary>Week 1</summary>
 
 ### Octocat
-!
+✅ Repo, license, readme en Wiki aangemaakt.
 ### Terminal
 * [CLI interactive tutorial install guide](https://github.com/robin500818167/Project-Tech/wiki/CLI-interactive-tutorial-install-guide)
 ### Concept
@@ -16,11 +16,11 @@
 <summary>Week 2</summary>
 
 ### Docs
-!
+✅ Begin gemaakt van mijn Readme die vul ik later nog aan.
 ### Git it
 * [Git it](https://github.com/robin500818167/Project-Tech/wiki/git-it)
 ### Building
-!
+✅ Mijn HTML en CSS dynamisch gemaakt doormiddel van handlebars.
 </details>
 <details>
 <summary>Week 3</summary>
@@ -35,8 +35,6 @@
 <details>
 <summary>Week 4</summary>
 
-### Refactor
-!
 ### Deploy
 * [Deploy](https://github.com/robin500818167/Project-Tech/wiki/deploy)
 </details>
@@ -46,15 +44,15 @@
 <summary>Week 1</summary>
 
 ### Package
-!
+✅ Boilerplate, Camelcase, Nodemon en Gitignore.
 ### Serve
-!
+✅ Express
 </details>
 <details>
 <summary>Week 2</summary>
 
 ### Serve
-!
+✅ Routes
 ### Templating
 * [Templating Engines](https://github.com/robin500818167/Project-Tech/wiki/templating-engines)
 </details>
