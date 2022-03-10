@@ -1,29 +1,48 @@
-<details>
 # Project Tech
-</details>
 
-## Week 1
+<details>
+ <summary>Week 1</summary>
+
 * [CLI interactive tutorial install guide](https://github.com/robin500818167/Project-Tech/wiki/CLI-interactive-tutorial-install-guide)
- * test
+
 ### Concept
 * [Job Stories](https://github.com/robin500818167/Project-Tech/wiki/Job-Stories)
 * [Requirement list](https://github.com/robin500818167/Project-Tech/wiki/Requirement-list)
 * [Wireframes](https://github.com/robin500818167/Project-Tech/wiki/Wireframes)
-## Week 2
+</details>
+<details>
+<summary>Week 2</summary>
+
 * [Git it](https://github.com/robin500818167/Project-Tech/wiki/git-it)
-## Week 3
+</details>
+<details>
+<summary>Week 3</summary>
+
 * [Local](https://github.com/robin500818167/Project-Tech/wiki/local)
 * [Linting](https://github.com/robin500818167/Project-Tech/wiki/linting)
 * [Build](https://github.com/robin500818167/Project-Tech/wiki/build)
-## Week 4
+</details>
+<details>
+<summary>Week 4</summary>
+
 * [Deploy](https://github.com/robin500818167/Project-Tech/wiki/deploy)
+</details>
 
 # Backend development
-## Week 1
-## Week 2
+<details>
+<summary>Week 1</summary>
+</details>
+<details>
+<summary>Week 2</summary>
+
 * [Templating Engines](https://github.com/robin500818167/Project-Tech/wiki/templating-engines)
+</details>
+
 
 # Frontend development
-## Week 1
+<details>
+<summary>Week 1</summary>
+
 * [Basics](https://github.com/robin500818167/Project-Tech/wiki/basics)
 * [Enhancement](https://github.com/robin500818167/Project-Tech/wiki/enhancement)
+</details>
