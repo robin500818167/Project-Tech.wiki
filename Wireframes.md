@@ -1,3 +1,3 @@
 Grofweg zullen de meeste pagina's wel lijken op een standaard datingapp omdat veel functionaliteiten hetzelfde zullen zijn. Het grote verschil is dat het niet gaat om daten, maar om het vinden van een sport maatje. Hieronder mijn schetsen vanuit de les van maandag 7 februari. 
 
-![Fotos wireframe](https://github.com/robin500818167/Project-Tech/blob/main/Images/WhatsApp%20Image%202022-02-07%20at%2021.44.52.jpeg)
+![Fotos wireframe](https://github.com/robin500818167/Project-Tech/blob/main/Images/wireframes.jpeg)
