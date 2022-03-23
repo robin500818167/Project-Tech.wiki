@@ -1,6 +1,9 @@
 ## Vercel
-Ik dacht in eerste instantie te gaan voor Vercel. Een oud klasgenoot raadde dat aan. Het leek makkelijk, maar ik bleef maar terecht komen op een 404 page. Omdat de rest van mijn huidige klasgenoten gekozen hadden voor Heroku ben ik daar toch op overgestapt omdat dat makkelijker (samen)werkt. 
+Ik dacht in eerste instantie te gaan voor Vercel. Een oud klasgenoot raadde dat aan. Het leek makkelijk, maar ik bleef maar terecht komen op een 404 page. Omdat de rest van mijn huidige klasgenoten gekozen hadden voor Heroku ben ik daar toch op overgestapt omdat dat makkelijker (samen)werkt en ze je kunnen helpen door evenutele problemen. 
 
 ## Heroku
 Ook heroku ging niet van zijn leien dakje. Via dashboard probeerde ik mijn repo te verbinden en daar bleef maar staan "Your app was successfully deployed." en vervolgens als ik de pagina opende bleef hij lang laden en daarna kreeg ik een application error fout. 
-Hierom heb ik mijn klasgenoten om hulp gevraagd. Uiteindelijk bleek ik `app.use('/static', express.static(path.join(__dirname, 'static')));` moeten veranderen en deze regel `const path = require('path');` toevoegen en toen deed hij het! 😁
+Hierom heb ik mijn klasgenoten om hulp gevraagd. Uiteindelijk bleek ik `app.use('/static', express.static(path.join(__dirname, 'static')));` moeten veranderen en deze regel `const path = require('path');` toevoegen en toen deed hij het! 😁 Voor de rest werkte heroku eigenlijk erg makkelijk met opzetten. Makkelijker dan gedacht omdat ik een beetje bang gemaakt was. 
+
+### Vercel vs Heroku
+Vaak is een van de eerste verschillen waar naar gekeken wordt prijs. Voor beide kon ik gratis in elk geval een applicatie gebruiken dus viel prijs verschil voor nu even weg. Ik krijg bij het onderzoek hierna het idee dat Heroku wat toegankelijker is voor iedereen en Vercel misschien relevanter is voor als je bekender bent als programmeur. Voor mij als beginner vind ik het van belang dat het makkelijk in gebruik is en bij mijn applicatie online zetten bleek wel dat bij Heroku makkelijker ging. Online lees ik wel dat Heroku vrij duur is, maar daar heb ik in dit geval geen last van. 
