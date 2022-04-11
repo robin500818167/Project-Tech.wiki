@@ -72,23 +72,10 @@
 </details>
 
 # Frontend development
-<details>
-<summary>Week 1</summary>
 
 ### Basics
 * [Basics](https://github.com/robin500818167/Project-Tech/wiki/basics)
 ### Enchancement
 * [Enhancement](https://github.com/robin500818167/Project-Tech/wiki/enhancement)
-</details>
-<details>
-<summary>Week 2</summary>
-?
-</details>
-<details>
-<summary>Week 3</summary>
-?
-</details>
-<details>
-<summary>Week 4</summary>
-?
-</details>
+### Client-side javascript
+* [Client-side](https://github.com/robin500818167/Project-Tech/wiki/clientside)
